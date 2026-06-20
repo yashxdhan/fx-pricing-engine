@@ -1,0 +1,21 @@
+client_id,client_type,total_trades,avg_size_M,avg_spread_quoted,avg_move_1min,avg_move_5min,avg_move_30min,avg_pnl_1min,avg_pnl_5min,avg_pnl_30min,total_pnl_5min,win_rate,move_consistency,toxicity_score,risk_category,recommendation
+SNB,Sovereign,350,106.7,1.29,-0.02,0.06,0.41,0.66,0.58,0.24,204.21,0.686,0,5.6,SAFE,QUOTE TIGHT — valuable flow
+Siemens_Treasury,Corporate,361,12.9,1.32,-0.03,0.08,0.03,0.69,0.59,0.63,211.97,0.709,0,4.8,SAFE,QUOTE TIGHT — valuable flow
+BlackRock,Asset Manager,327,41.3,1.82,-0.01,0.1,0.11,0.91,0.81,0.8,264.45,0.728,0,4.3,SAFE,QUOTE TIGHT — valuable flow
+Norges_Bank,Sovereign,353,86.3,1.38,0.01,0.01,-0.04,0.68,0.68,0.74,238.87,0.72,0,3.5,SAFE,QUOTE TIGHT — valuable flow
+BMW_Treasury,Corporate,338,8.5,1.35,-0.03,-0.07,0.05,0.7,0.75,0.62,253.49,0.725,0,3.1,SAFE,QUOTE TIGHT — valuable flow
+Millennium,Hedge Fund,332,21.6,2.65,0.06,0.09,0.08,1.27,1.24,1.24,410.26,0.756,0,3.0,SAFE,QUOTE TIGHT — valuable flow
+Bridgewater,Hedge Fund,362,53.3,2.19,-0.01,0.1,0.09,1.1,1.0,1.0,361.18,0.765,0,2.8,SAFE,QUOTE TIGHT — valuable flow
+Barclays,Bank,342,22.4,2.09,0.0,0.08,0.08,1.04,0.97,0.97,330.53,0.757,0,2.8,SAFE,QUOTE TIGHT — valuable flow
+SAP_Treasury,Corporate,365,6.4,1.53,0.0,0.02,-0.2,0.76,0.74,0.96,270.27,0.748,0,2.5,SAFE,QUOTE TIGHT — valuable flow
+Airbus_Treasury,Corporate,351,20.5,1.43,-0.01,-0.08,-0.29,0.72,0.8,1.01,279.71,0.746,0,2.2,SAFE,QUOTE TIGHT — valuable flow
+Nestle_Treasury,Corporate,367,16.6,1.33,0.01,-0.03,-0.18,0.65,0.69,0.84,253.13,0.749,0,2.1,SAFE,QUOTE TIGHT — valuable flow
+Deutsche_Bank,Bank,338,31.2,2.0,-0.05,-0.02,-0.19,1.05,1.01,1.18,342.96,0.751,0,2.0,SAFE,QUOTE TIGHT — valuable flow
+Vanguard,Asset Manager,358,41.2,1.66,0.03,0.03,0.07,0.8,0.8,0.76,285.27,0.763,0,2.0,SAFE,QUOTE TIGHT — valuable flow
+Amundi,Asset Manager,386,27.3,1.83,0.0,0.0,-0.03,0.91,0.91,0.94,350.85,0.764,0,1.5,SAFE,QUOTE TIGHT — valuable flow
+Allianz_GI,Asset Manager,394,21.9,1.69,0.03,-0.03,-0.06,0.81,0.88,0.91,345.27,0.769,0,1.3,SAFE,QUOTE TIGHT — valuable flow
+BNP_Paribas,Bank,402,27.1,1.94,-0.01,-0.04,0.35,0.97,1.01,0.62,407.11,0.776,0,1.0,SAFE,QUOTE TIGHT — valuable flow
+DWS,Asset Manager,324,16.2,1.82,0.03,-0.11,0.01,0.87,1.02,0.9,329.4,0.79,0,0.4,SAFE,QUOTE TIGHT — valuable flow
+DE_Shaw,Hedge Fund,327,16.2,2.78,0.02,0.01,0.23,1.36,1.38,1.16,450.39,0.817,0,0.2,SAFE,QUOTE TIGHT — valuable flow
+Two_Sigma,Hedge Fund,342,10.5,2.86,-0.02,-0.03,-0.21,1.45,1.46,1.64,500.14,0.795,0,0.2,SAFE,QUOTE TIGHT — valuable flow
+Citadel,Hedge Fund,349,26.7,2.87,-0.04,-0.12,0.17,1.47,1.56,1.27,542.94,0.811,0,0.0,SAFE,QUOTE TIGHT — valuable flow

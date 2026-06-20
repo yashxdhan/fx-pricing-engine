@@ -1,0 +1,21 @@
+id,type,toxicity_true,avg_size
+BMW_Treasury,Corporate,0.1,8
+Siemens_Treasury,Corporate,0.12,12
+Nestle_Treasury,Corporate,0.08,15
+SAP_Treasury,Corporate,0.15,6
+Airbus_Treasury,Corporate,0.11,20
+Citadel,Hedge Fund,0.85,25
+Millennium,Hedge Fund,0.78,20
+Bridgewater,Hedge Fund,0.55,50
+DE_Shaw,Hedge Fund,0.82,15
+Two_Sigma,Hedge Fund,0.88,10
+BlackRock,Asset Manager,0.35,40
+Vanguard,Asset Manager,0.25,35
+Allianz_GI,Asset Manager,0.3,20
+DWS,Asset Manager,0.28,15
+Amundi,Asset Manager,0.32,25
+Deutsche_Bank,Bank,0.45,30
+BNP_Paribas,Bank,0.42,25
+Barclays,Bank,0.48,20
+Norges_Bank,Sovereign,0.05,80
+SNB,Sovereign,0.07,100
